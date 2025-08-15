@@ -1,6 +1,8 @@
 # QR Code Styling
 [![Version](https://img.shields.io/npm/v/qr-code-styling.svg)](https://www.npmjs.org/package/qr-code-styling)
 
+Used [in this dynamic QR code generator](https://www.izoukhai.com/products/qrcode)
+
 JavaScript library for generating QR codes with a logo and styling.
 
 Try it here https://qr-code-styling.com
